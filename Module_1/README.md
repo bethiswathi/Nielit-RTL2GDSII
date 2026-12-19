@@ -1,6 +1,32 @@
 Nielit-RTL2GDSII
 <details><summary>Lab-1:Implementation of AND Gate using Verilator </summary>
 This is lab 1 about and gate implemetation 
+  
+#### Procedure:
+
+1. Create a directory for your lab: mkdir and_gate
+2. Inside this directory, open gvim editor to create design rtl code: gvim and_gate-design.v
+3. Write the testbench by opening file: gvim and_gate_tb.v
+4. Save the files using :wq!
+5. Use the following code to simulate the design using verilator
+6. If any error is available, resolve it.
+7. After simulation, a new directory "obj_dir" will be created by tool, check it by using "ls"
+8. Open obj_dir
+9. Use the following command to execute the automatically generated makefile that builds the C++ simulation model from your Verilog/system Verilog code.
+  ```
+    make -f Vand_gate_tb.mk Vand_gate_tb
+  ```
+10. A new directory with name Vand_gate_tb will be created.
+11. Use the following command to compile
+   ```
+   ./Vand_gate_tb
+   ```
+12. Observe the simulation output.
+13. Launch the GTKWave to view the output waveform using the below command
+   ````````
+    gtkwave dump_and_gate.vcd &
+   ````````
+  
 </details>
 <details><summary>Lab-2:Implementation of 4x1 MUX using Verilator</summary>
   This is lab2 about mux implementation
