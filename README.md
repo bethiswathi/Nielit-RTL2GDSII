@@ -1,56 +1,20 @@
-
-# 🚧 Nielit-RTL2GDSII 
-RTL design and IP Integration
-
-This week is focussed on verilog RTL design, simulation, synthesis and optimization.
-
-### 🧩 **Table of Contents**
-<details>
-  <summary> Module_1- RTL design and IP Integration<a href="Module_1/README.md"> Module_1/README.md</a></summary>
-
-  - Introduction to chip design flow
-  - Fundamentals of verilog: syntax, modules, hierarchy, modelling styles
-  - Introduction to Design and verification tool Verilator
-  - Labs 
-
-</details>
-<details>
-  <summary> Module_2- Timing libs, hierachical vs flat synthesis and efficient flop coding styles<a href="Day_2/README.md"> Day_2/README.md</a></summary>
-
-  - Introduction to timing .libs
-  - Hierachical vs Flat synthesis
-  - Various Flop coding styles and optimization
-    
-</details>
-<details>
-  <summary> Module_3- Combinational and sequential optimizations<a href="Day_3/README.md"> Day_3/README.md</a></summary>
-
-  - Introduction to optimizations
-  - Combinational logic optimizations
-  - Sequential logic optimizations
-  - Sequential optimizations for unused outputs
   
-</details>
-<details>
-  <summary> Module_4- GLS,blocking vs non-blocking and Synthesis-Simulation mismatch<a href="Day_4/README.md"> Day_4/README.md</a></summary>
+# 🚀 RTL2GDSII Using Open Source Tools 
 
-  - GLS, Synthesis-simulation mismatch and blocking/Non-blocking statements
-  - Labs on GLS and synthesis-simulation Mismatch
-  - Labs on synth-sim mismatch for blocking statement
+#### This workshop focusses on complete RTL to GDSII flow and observing the layout in magic tool
 
-</details>
-<details>
-  <summary> Module_5- Optimization in synthesis<a href="Day_5/README.md"> Day_5/README.md</a></summary>
-  
-  - If case constructs
-  - Labs on "Incomplete if Case"
-  - Labs on "Incomplete overlapping Case"
-  - for loop and for generate
-  - Labs on "for loop" and "for generate"
-  
-</details>
-  
-Each day's README includes:
-  - Clear explanation of the day's concepts
+Module_1: RTL design and IP Integration <a href="Module_1/README.md"> README.md</a>
+
+Module_2: Advanced RTL Design and CDC/RDC Handling <a href="Module_2/README.md"> README.md</a>
+
+Module_3: RTL Synthesis and Static Timing Constraints <a href="Module_3/README.md"> README.md</a>
+
+Module_4: Physical Awareness: Standard Cells, LEF/DEF, Timing and Parasitics <a href="Module_4/README.md"> README.md</a>
+
+Module_5:  RTL to GDSII: Full Physical Design <a href="Module_5/README.md"> README.md</a>
+
+Module_6:  Design and Implementation of RISC-V Based SOC with AXI Interconnect <a href="Module_6/README.md"> README.md</a>
+
+Each module's README includes:
+  - Clear explanation of the concepts
   - Step-by-step practical labs with code and screenshots
-
