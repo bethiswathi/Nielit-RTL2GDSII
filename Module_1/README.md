@@ -9,6 +9,7 @@ This is lab 1 about and gate implemetation
 3. Write the testbench by opening file: gvim and_gate_tb.v
 4. Save the files using :wq!
 5. Use the following code to simulate the design using verilator
+   <img width="940" height="50" alt="image" src="https://github.com/user-attachments/assets/886f3cb4-86ec-405a-ba6f-c2b7955f3b36" />
 6. If any error is available, resolve it.
 7. After simulation, a new directory "obj_dir" will be created by tool, check it by using "ls"
 8. Open obj_dir
@@ -22,10 +23,16 @@ This is lab 1 about and gate implemetation
    ./Vand_gate_tb
    ```
 12. Observe the simulation output.
+    <img width="940" height="188" alt="image" src="https://github.com/user-attachments/assets/6f622f63-15ab-4a11-a973-8056ab8354ec" />
+
 13. Launch the GTKWave to view the output waveform using the below command
    ````````
     gtkwave dump_and_gate.vcd &
    ````````
+   <img width="940" height="140" alt="image" src="https://github.com/user-attachments/assets/34ab5afa-a320-4974-a096-8b60ae1fe5e4" />
+
+   <img width="840" height="342" alt="image" src="https://github.com/user-attachments/assets/d1558bf5-a058-44f6-97c7-ab5d17054ffb" />
+
   
 </details>
 <details><summary>Lab-2:Implementation of 4x1 MUX using Verilator</summary>
